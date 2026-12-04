@@ -20,6 +20,9 @@ body{margin:0;background:var(--bg);color:var(--ink);
 main{max-width:44rem;margin:0 auto;padding:3.5rem 1.25rem 4rem}
 h1,.t{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
 h1{font-size:clamp(2rem,6vw,2.7rem);line-height:1.1;margin:0 0 .6rem;font-weight:700;letter-spacing:-.01em}
+.hero{display:flex;gap:1.5rem;align-items:flex-start;justify-content:space-between}
+.hero img{width:7.5rem;height:7.5rem;object-fit:cover;border-radius:.5rem;flex:none;background:var(--line)}
+@media (max-width:34rem){ .hero img{width:5rem;height:5rem} }
 .lede{margin:0 0 1.1rem;color:var(--muted);max-width:36rem}
 .links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin:0 0 2.5rem;padding:0;list-style:none}
 .links a{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
@@ -54,8 +57,13 @@ footer{margin-top:2rem;font-size:.85rem;color:var(--muted)}
 </head>
 <body>
 <main>
-  <h1>Aravind Unni</h1>
-  <p class="lede">PhD candidate in Chemical Engineering at the Karlsruhe Institute of Technology. I work on kinetic Monte Carlo simulation of SEI formation on lithium metal.</p>
+  <div class="hero">
+    <div>
+      <h1>Aravind Unni</h1>
+      <p class="lede">PhD candidate in Chemical Engineering at the Karlsruhe Institute of Technology. I work on kinetic Monte Carlo simulation of SEI formation on lithium metal.</p>
+    </div>
+    <img src="photo.jpg" alt="Portrait of Aravind Unni" width="120" height="120" onerror="this.remove()">
+  </div>
   <ul class="links">
     <li><a href="Unni_CV_research.pdf">Download CV (PDF)</a></li>
     <li><a href="https://www.linkedin.com/in/aravindunni18">LinkedIn</a></li>
@@ -148,6 +156,18 @@ footer{margin-top:2rem;font-size:.85rem;color:var(--muted)}
     <div class="body">
       <div class="row"><div class="when">2020</div><div class="what">
         <p>Graduate Aptitude Test in Engineering (GATE), Chemical Engineering: All India Rank 120, score 744/1000 (top 1% nationwide).</p></div></div>
+    </div>
+  </details>
+
+  <details>
+    <summary><span class="t">Referees</span><span class="s">Two academic referees; contact details on request</span></summary>
+    <div class="body">
+      <div class="row"><div class="when">KIT</div><div class="what">
+        <p><strong>Prof. Ulrike Krewer</strong></p>
+        <p>Institute for Applied Materials, Electrochemical Technologies (IAM-ET), Karlsruhe Institute of Technology, Germany.</p></div></div>
+      <div class="row"><div class="when">IISc</div><div class="what">
+        <p><strong>Prof. Sudeep Punnathanam</strong></p>
+        <p>Department of Chemical Engineering, Indian Institute of Science (IISc), Bangalore, India.</p></div></div>
     </div>
   </details>
 
