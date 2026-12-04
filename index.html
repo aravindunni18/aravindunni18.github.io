@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aravind Unni, simulation scientist</title>
+<meta name="description" content="CV of Aravind Unni: PhD candidate in Chemical Engineering at KIT, working on kinetic Monte Carlo simulation of SEI formation on lithium metal.">
+<style>
+:root{
+  --bg:#F5F7F8; --ink:#14212B; --muted:#51606B; --line:#D5DDE2; --accent:#1F5FA8; --hover:#E9EEF1;
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#10171C; --ink:#E6ECF0; --muted:#9AA8B2; --line:#26333C; --accent:#6FB1F0; --hover:#18222A; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:3.5rem 1.25rem 4rem}
+h1,.t{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+h1{font-size:clamp(2rem,6vw,2.7rem);line-height:1.1;margin:0 0 .6rem;font-weight:700;letter-spacing:-.01em}
+.lede{margin:0 0 1.1rem;color:var(--muted);max-width:36rem}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin:0 0 2.5rem;padding:0;list-style:none}
+.links a{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+.links a:hover{border-bottom-width:2px}
+.bar{display:flex;justify-content:flex-end;margin-bottom:.4rem}
+button{font:inherit;font-size:.9rem;color:var(--muted);background:none;border:0;padding:.3rem 0;cursor:pointer}
+button:hover{color:var(--ink)}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:1rem 2rem 1rem .25rem;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:.5rem;top:1.55rem;width:.55rem;height:.55rem;
+  border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);transition:transform .2s ease}
+details[open] summary::after{transform:rotate(-135deg);top:1.8rem}
+summary:hover{background:var(--hover)}
+.t{display:block;font-size:1.2rem;font-weight:700}
+.s{display:block;font-size:.93rem;color:var(--muted)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.body{padding:.2rem .25rem 1.4rem}
+.row{display:grid;grid-template-columns:7.5rem 1fr;gap:.25rem 1rem;margin:0 0 1.1rem}
+.when{color:var(--muted);font-size:.93rem}
+.what p{margin:0 0 .35rem;max-width:34rem}
+.what strong{font-weight:600}
+ul{margin:.3rem 0 0;padding-left:1.1rem;max-width:34rem}
+li{margin:0 0 .3rem}
+footer{margin-top:2rem;font-size:.85rem;color:var(--muted)}
+@media (max-width:34rem){ .row{grid-template-columns:1fr} }
+@media (prefers-reduced-motion:reduce){ summary::after{transition:none} }
+@media print{ .bar,.links a[href$=".pdf"]{display:none} summary::after{display:none} }
+</style>
+</head>
+<body>
+<main>
+  <h1>Aravind Unni</h1>
+  <p class="lede">PhD candidate in Chemical Engineering at the Karlsruhe Institute of Technology. I work on kinetic Monte Carlo simulation of SEI formation on lithium metal.</p>
+  <ul class="links">
+    <li><a href="Unni_CV_research.pdf">Download CV (PDF)</a></li>
+    <li><a href="https://www.linkedin.com/in/aravindunni18">LinkedIn</a></li>
+    <li><a href="https://github.com/aravindunni18">GitHub</a></li>
+  </ul>
+
+  <div class="bar"><button type="button" id="toggle">Expand all</button></div>
+
+  <details>
+    <summary><span class="t">Education</span><span class="s">PhD at KIT, M.Tech at IISc, B.Tech at NIT Calicut</span></summary>
+    <div class="body">
+      <div class="row"><div class="when">2023 to present</div><div class="what">
+        <p><strong>Doctoral candidate, Chemical Engineering</strong>, IAM-ET, Karlsruhe Institute of Technology (KIT), Germany.</p>
+        <p>Kinetic Monte Carlo simulation study of the lithium–liquid interface in lithium-metal batteries.</p></div></div>
+      <div class="row"><div class="when">2020 to 2022</div><div class="what">
+        <p><strong>M.Tech, Chemical Engineering</strong>, Indian Institute of Science (IISc), Bangalore. CGPA 9.3/10.</p></div></div>
+      <div class="row"><div class="when">2015 to 2019</div><div class="what">
+        <p><strong>B.Tech, Chemical Engineering</strong>, National Institute of Technology (NIT) Calicut, India. CGPA 8.05/10.</p></div></div>
+    </div>
+  </details>
+
+  <details>
+    <summary><span class="t">Research</span><span class="s">Kinetic Monte Carlo model of SEI formation on lithium metal</span></summary>
+    <div class="body">
+      <div class="row"><div class="when">2023 to present</div><div class="what">
+        <p><strong>Mechanistic kMC simulation of SEI formation</strong> (PhD, KIT)</p>
+        <ul>
+          <li>Extended an in-house 3D kinetic Monte Carlo framework in MATLAB (species transport, electrochemical reaction kinetics) and verified that the implemented physics behaves correctly.</li>
+          <li>Integrated collaborators’ DFT barriers into the reaction network and converted them to kMC rates.</li>
+          <li>Calibrated the model against experimental gas-evolution data; predicted gas evolution and layer growth across electrolyte concentrations.</li>
+        </ul></div></div>
+    </div>
+  </details>
+
+  <details>
+    <summary><span class="t">Work experience</span><span class="s">Project Associate at IISc Bangalore, 2022 to 2023</span></summary>
+    <div class="body">
+      <div class="row"><div class="when">08/2022 to 06/2023</div><div class="what">
+        <p><strong>Project Associate I</strong>, Indian Institute of Science (IISc), Bangalore, India.</p>
+        <ul>
+          <li>Wrote C++, Fortran and Python simulation routines and Linux/Bash scripts to run Hybrid Monte Carlo and umbrella-sampling simulations on HPC clusters (LAMMPS, GROMACS).</li>
+          <li>Computed free-energy barriers for NaCl nucleation in aqueous solution.</li>
+        </ul></div></div>
+    </div>
+  </details>
+
+  <details>
+    <summary><span class="t">Earlier projects</span><span class="s">M.Tech thesis, a course project and the B.Tech thesis</span></summary>
+    <div class="body">
+      <div class="row"><div class="when">2021 to 2022</div><div class="what">
+        <p><strong>Free energies of NaCl clusters during crystal nucleation</strong> (M.Tech thesis, IISc). Computed the free-energy change of cluster formation with Hybrid Monte Carlo and umbrella sampling, run on HPC clusters.</p></div></div>
+      <div class="row"><div class="when">2021</div><div class="what">
+        <p><strong>Umbrella sampling of dense hard-sphere fluids</strong> (course project, IISc). Computed the excess chemical potential versus fluid density with Monte Carlo simulations.</p></div></div>
+      <div class="row"><div class="when">2019</div><div class="what">
+        <p><strong>Hybrid ultrafiltration membranes for heavy metal removal</strong> (B.Tech thesis, NIT Calicut). Synthesised and characterised polymeric membranes for removing heavy metals from wastewater.</p></div></div>
+    </div>
+  </details>
+
+  <details>
+    <summary><span class="t">Conference presentations</span><span class="s">Three talks and three posters, 2024 to 2026</span></summary>
+    <div class="body">
+      <div class="row"><div class="when">Talks</div><div class="what">
+        <p>GDCh Electrochemistry, Bayreuth (09/2026)</p>
+        <p>ISE Annual Meeting, Sydney (09/2026)</p>
+        <p>ISE Annual Meeting, Mainz (09/2025)</p>
+        <p>Topic: kMC modelling of native SEI formation on Li metal.</p></div></div>
+      <div class="row"><div class="when">Posters</div><div class="what">
+        <p>Kraftwerk Batterie 2026; ModVal 2025 and 2024.</p></div></div>
+    </div>
+  </details>
+
+  <details>
+    <summary><span class="t">Skills and languages</span><span class="s">Scientific computing, Python, MATLAB, C++, HPC, German A1</span></summary>
+    <div class="body">
+      <div class="row"><div class="when">Scientific computing</div><div class="what">
+        <p>Kinetic and hybrid Monte Carlo, reaction-network modelling, free-energy sampling, validation against experiments.</p></div></div>
+      <div class="row"><div class="when">Programming</div><div class="what">
+        <p>Python (NumPy, Pandas), MATLAB, C++, Fortran, Bash.</p></div></div>
+      <div class="row"><div class="when">Machine learning</div><div class="what">
+        <p>Fundamentals (random forests; coursework).</p></div></div>
+      <div class="row"><div class="when">Tools</div><div class="what">
+        <p>Linux, Git, HPC clusters, LAMMPS, GROMACS, OVITO, LaTeX.</p></div></div>
+      <div class="row"><div class="when">Languages</div><div class="what">
+        <p>English (fluent), German (A1 certified, learning), Malayalam (native).</p></div></div>
+    </div>
+  </details>
+
+  <details>
+    <summary><span class="t">Awards</span><span class="s">GATE Chemical Engineering 2020, All India Rank 120</span></summary>
+    <div class="body">
+      <div class="row"><div class="when">2020</div><div class="what">
+        <p>Graduate Aptitude Test in Engineering (GATE), Chemical Engineering: All India Rank 120, score 744/1000 (top 1% nationwide).</p></div></div>
+    </div>
+  </details>
+
+  <footer>Updated December 2026.</footer>
+</main>
+<script>
+(function(){
+  var all=document.querySelectorAll("details"), btn=document.getElementById("toggle");
+  function sync(){
+    var open=0; all.forEach(function(d){ if(d.open) open++; });
+    btn.textContent = open===all.length ? "Collapse all" : "Expand all";
+  }
+  btn.addEventListener("click",function(){
+    var open=0; all.forEach(function(d){ if(d.open) open++; });
+    var target = open!==all.length;
+    all.forEach(function(d){ d.open=target; });
+    sync();
+  });
+  all.forEach(function(d){ d.addEventListener("toggle",sync); });
+  window.addEventListener("beforeprint",function(){ all.forEach(function(d){ d.open=true; }); });
+})();
+</script>
+</body>
+</html>
